@@ -14,12 +14,12 @@
 
 \usepackage{lmodern} % 使用 Latin Modern 字体，支持斜体
 \usepackage[T1]{fontenc}
-\usepackage[lf,default]{FiraSans}
+\usepackage[lf]{FiraSans}
 \renewcommand{\ttdefault}{FiraSans} % Use FiraSans for monospace text
 
-% 改善大写I的显示清晰度 - 使用有衬线的字体，大写I带上下横线
-\usepackage{charter} % 使用Charter字体，大写I有非常清晰的上下横线
-\renewcommand{\familydefault}{\rmdefault}
+% 改善大写I和数字1的区分度 - 使用DejaVu Sans Mono等宽字体替换FiraSans
+\usepackage{DejaVuSansMono}
+\renewcommand{\sfdefault}{DejaVuSansMono-TLF}
 
 \usepackage{regexpatch}
 \usepackage[os=mac]{menukeys}
